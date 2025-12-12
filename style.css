@@ -1,0 +1,76 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.hero{
+    height:70vh;
+    background:linear-gradient(to right,#0099ff,#0066ff);
+    margin-top:70px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.feature-card{
+    transition:0.3s;
+}
+.feature-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.page-title{
+    text-align:center;
+    margin-top:100px;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.info{
+    text-align:center;
+    font-size:18px;
+}
+
+.back-btn{
+    display:block;
+    width:200px;
+    margin:30px auto;
+    text-align:center;
+    padding:12px;
+    background:#222;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+}
+
+.contact-form{
+    width:320px;
+    margin:20px auto;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.contact-form input, textarea{
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.contact-form button{
+    background:#0077ff;
+    padding:12px;
+    color:white;
+    border:none;
+    border-radius:6px;
+}
+
+.success{
+    color:green;
+    text-align:center;
+    margin-top:10px;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}

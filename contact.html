@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+
+    <!-- Inline CSS -->
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .page-title{
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .contact-form{
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+        }
+
+        .contact-form input,
+        .contact-form textarea{
+            margin-bottom: 12px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        .contact-form button{
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .success{
+            color: green;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .back-btn{
+            display: inline-block;
+            margin-top: 20px;
+            font-size: 18px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1 class="page-title">Contact Us</h1>
+
+<form class="contact-form" onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+</form>
+
+<p id="successMsg" class="success"></p>
+
+<a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+<!-- Inline JS -->
+<script>
+    function sendMessage(event){
+        event.preventDefault();
+        document.getElementById("successMsg").innerText = "Message Sent Successfully!";
+    }
+</script>
+
+</body>
+</html>
